@@ -1,0 +1,30 @@
+{
+  "name": "kelp-quest",
+  "version": "1.0.0",
+  "description": "A click-and-manage eco-simulation game where you restore ocean health by planting kelp forests",
+  "private": true,
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "p5": "^1.7.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.0",
+    "vite": "^5.0.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "game",
+    "eco-simulation",
+    "p5js",
+    "react",
+    "kelp",
+    "ocean"
+  ],
+  "author": "",
+  "license": "MIT"
+}
